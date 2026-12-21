@@ -544,7 +544,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
 
-MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 续拍使用该版本 Release 中的 `opening.mp4`。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
+MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 第 3 条用 Release 中的 `opening.mp4` 续拍，第 4、5 条直接使用 `images/claude.clawd.png` 作为角色参考图。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
 
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
@@ -608,7 +608,41 @@ Clawd 刚冲过终点，奖杯还没摸到，禁止通行牌就落了下来。�
 
 Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮箱里冒了出来。用原片最后一帧引导续拍，保留了开头，没有循环镜头。
 
-### 4. MiniMax H3 标准版 · Claude 账号的最后一天
+### 4. HappyWan · 做着做着，自己被打包了
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221-cake"><img src="images/screenshot/happywan-20261221-202311/clawd-voiced.png" width="280" alt="Clawd 戴着厨师帽给草莓蛋糕挤奶油"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221-cake)
+
+脚本目录 [`scripts/happywan-20261221-202311/`](scripts/happywan-20261221-202311/)
+
+[视频生成](scripts/happywan-20261221-202311/video.mjs) · [配音与字幕](scripts/happywan-20261221-202311/voice.py) · [本地合成](scripts/happywan-20261221-202311/compose.mjs)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 35.75 秒 | 晓臻配音、18 段中文字幕，480 × 854 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221-cake/clawd-voiced.mp4) |
+| 模型直出原片 | 30.04 秒 | 指定分镜，含模型原声 | [下载 original.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221-cake/original.mp4) |
+
+这次按时间写了分镜。Clawd 戴上厨师帽，给草莓蛋糕挤奶油。一转眼，它自己却成了蛋糕装饰，刚从奶油里挣脱，又被装进了外卖盒。配音版按旁白时长调整播放速度，全程正放。
+
+### 5. HappyWan · 风控世界大冒险
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221-adventure"><img src="images/screenshot/happywan-20261221-202312/clawd-voiced.png" width="280" alt="Clawd 和几何小伙伴被红色巨眼盯上"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221-adventure)
+
+脚本目录 [`scripts/happywan-20261221-202312/`](scripts/happywan-20261221-202312/)
+
+[视频生成](scripts/happywan-20261221-202312/video.mjs) · [配音与字幕](scripts/happywan-20261221-202312/voice.py) · [本地合成](scripts/happywan-20261221-202312/compose.mjs)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 30.08 秒 | 云哲配音、18 段中文字幕，480 × 854 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221-adventure/clawd-voiced.mp4) |
+| 模型直出原片 | 30.04 秒 | 模型自由发挥，含模型原声 | [下载 original.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221-adventure/original.mp4) |
+
+只给 HappyWan 角色参考图、旁白文案和喜剧方向，场景和剧情交给模型发挥。Clawd 走上悬空阶梯，遇到一群几何形状的小伙伴，头顶突然睁开一只红色巨眼。配音版按旁白时长调整播放速度，全程正放。
+
+### 6. MiniMax H3 标准版 · Claude 账号的最后一天
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221"><img src="images/screenshot/minimax-h3-20261221-173604/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · Claude 账号的最后一天，配音版最后一帧"></a>
 
@@ -626,7 +660,7 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 两段 768 × 1344 的 AI 原片各约 15 秒，在机械眼锁定 Clawd 后切到追逐镜头，最后一朵白花从墓碑后探出来。
 
-### 5. MiniMax H3 标准版 · 抓娃娃机里的 Claude
+### 7. MiniMax H3 标准版 · 抓娃娃机里的 Claude
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine"><img src="images/screenshot/minimax-h3-20261221-180335/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · 抓娃娃机里的 Claude，机械爪抓住 Clawd 玩偶"></a>
 
@@ -644,7 +678,7 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 这次把 Clawd 做成了毛绒玩偶。机械爪刚把它从玩偶堆里捞起来，红色挂锁就亮了。它沿着螺旋滑道掉进退币口，变成一枚印着自己的金币。
 
-### 6. 万相 3.0 · 封禁与重生
+### 8. 万相 3.0 · 封禁与重生
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221-rebirth"><img src="images/screenshot/wan3.0-video-20261221-185001/clawd-voiced.png" width="280" alt="霓虹键盘上，Clawd 正在分解成发光的橘色像素"></a>
 
@@ -661,7 +695,7 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 红光扫过键盘，Clawd 散成橘色像素，拼成一把红锁。旁白念完「导引审查之力」后，画面开始倒放，红锁又变回 Clawd。整片只生成了一次视频，配音和字幕沿用上一版万相的晓晓录音与时间轴，从头到尾正常播放。
 
-### 7. Qwen-Image 2.0 · Clawd 的纸海历险记
+### 9. Qwen-Image 2.0 · Clawd 的纸海历险记
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/qwen-image-2.0-20261221-paper-sea"><img src="images/screenshot/qwen-image-2.0-20261221-193052/clawd-voiced.png" width="280" alt="Clawd 乘纸船在月下破浪"></a>
 
