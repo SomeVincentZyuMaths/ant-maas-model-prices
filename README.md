@@ -565,6 +565,33 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 分别用神殿合成图和 Clawd 原始 PNG 作为首帧，两条任务都成功生成了 5 秒、480P 的竖屏视频。按接口输出标价估算每条 1.50 元，实际扣费以账单为准。
 
+### 3. 万相 3.0 · Claude 账号的最后一天
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221"><img src="images/screenshot/wan3.0-video-20261221-173604/clawd-voiced.png" width="280" alt="万相 3.0 · Claude 账号的最后一天，配音版最后一帧"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 36.50 秒 | 晓晓女声、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221/clawd-voiced.mp4) |
+| 模型直出原片 | 30.02 秒 | 从敲代码到触碰政策边界，含模型原声 | [下载 part1.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221/part1.mp4) |
+
+模型一次生成约 30 秒的 480 × 854 竖屏动画，从夜里敲代码一直演到墓碑旁开出小白花。
+
+### 4. MiniMax H3 标准版 · Claude 账号的最后一天
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221"><img src="images/screenshot/minimax-h3-20261221-173604/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · Claude 账号的最后一天，配音版最后一帧"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 33.75 秒 | 云健男声、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/clawd-voiced.mp4) |
+| 模型直出第 1 段 | 15.08 秒 | 键盘冒火花，机械眼锁定主角 | [下载 part1.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/part1.mp4) |
+| 模型直出第 2 段 | 15.08 秒 | 警告弹窗追逐，激光落下 | [下载 part2.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/part2.mp4) |
+
+两段 768 × 1344 的 AI 原片各约 15 秒，在机械眼锁定 Clawd 后切到追逐镜头，最后一朵白花从墓碑后探出来。
+
 ## 本地复查
 
 使用 Node.js 24，在已忽略的 `private/` 下分别放置 `baseurl.txt` 和 `apikey.txt`。在项目根目录执行 `node scripts/list-models.mjs` 查询当前列表。加上 `--report` 会同步更新本文折叠的分档价格和独立价格表，前面的模型清单和视频对比保留本次快照。
