@@ -14,7 +14,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 <details>
 <summary>查看 CC Switch 获取模型列表的截图（共 20 个）</summary>
 
-![CC Switch 的模型选择窗口显示已选 20 个，共 20 个](images/screenshot/cc-switch-model-list.png)
+![CC Switch 的模型选择窗口显示已选 20 个，共 20 个](images/screenshot/cc-switch-model-list-20261221.png)
 
 </details>
 
@@ -530,11 +530,11 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 2026 年 12 月 21 日，蚂蚁数科 MaaS 活动页显示，受邀新用户注册并绑定邀请关系后，双方各得 **2,000 Credits**，每日邀请新用户上限为 10 人。以下网页截图已裁去账号信息。
 
-![支付宝邀请活动奖励及规则](images/screenshot/alipay-invite-rewards.png)
+![支付宝邀请活动奖励及规则](images/screenshot/alipay-invite-rewards-20261221.png)
 
 在「我的订阅」中可以看到已生效的邀请奖励。页面提示使用 Token Plan for Agent 专用 API Key 才能抵扣套餐额度，未使用的余额到期作废。
 
-![Token Plan 订阅页的专用密钥提示与邀请奖励状态](images/screenshot/alipay-token-plan.png)
+![Token Plan 订阅页的专用密钥提示与邀请奖励状态](images/screenshot/alipay-token-plan-20261221.png)
 
 点左侧「我的订阅」可以查看总余额和每笔奖励的到期日。12 月 21 日截图时，我收到 5 笔邀请奖励，共 10,000 Credits，已使用 6,273.54，剩余 **3,726.46 Credits**。下方每张套餐卡片左侧的数字是已用额度，右侧百分比才是剩余比例。
 
