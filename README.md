@@ -540,6 +540,8 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221"><img src="images/screenshot/minimax-h3-fast-20261221-164114/clawd-voiced.png" width="280" alt="MiniMax H3 Fast 配音版第 5.55 秒，Clawd 打开金色宝箱"></a>
+
 [查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221)
 
 | 版本 | 时长 | 画面与声音 | 下载 |
