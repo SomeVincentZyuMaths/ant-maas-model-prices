@@ -10,7 +10,7 @@ const graph = [
   '[0:v]split=2[intro][replay]',
   '[intro]setpts=1.15*(PTS-STARTPTS),fps=24,trim=end_frame=417,setpts=PTS-STARTPTS[a]',
   '[replay]crop=440:792:20:36,scale=480:864,hflip,setpts=1.07*(PTS-STARTPTS),fps=24,setpts=PTS-STARTPTS[b]',
-  "[a][b]concat=n=2:v=1:a=0,subtitles=subtitles/clawd-full.srt:force_style='FontName=Microsoft YaHei,FontSize=12,Bold=1,Outline=1,Shadow=0,MarginV=42,MarginL=6,MarginR=6,OutlineColour=&H001B0D19'[v]",
+  "[a][b]concat=n=2:v=1:a=0,subtitles=subtitles/api/clawd-full.srt:force_style='FontName=Microsoft YaHei,FontSize=12,Bold=1,Outline=1,Shadow=0,MarginV=42,MarginL=6,MarginR=6,OutlineColour=&H001B0D19'[v]",
   '[0:a]asplit=2[x][y]',
   '[x]atempo=0.869565,apad,atrim=duration=17.375,asetpts=PTS-STARTPTS[m]',
   '[y]atempo=0.93458,asetpts=PTS-STARTPTS[n]',

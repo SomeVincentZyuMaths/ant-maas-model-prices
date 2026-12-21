@@ -9,7 +9,7 @@
 
 CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改成 `GET /v1/models?limit=100&withPrice=true` 后，拿到了 **80 个不同的模型 ID**，返回的 `has_more` 为假。能列出模型还不能证明当前套餐有调用权限。
 
-[独立价格表](model-prices.md) · [查看分档价格](#分档价格) · [查询脚本](scripts/list-models.mjs) · [中文字幕](subtitles/clawd-full.srt) · [MiniMax 视频与下载](#视频体验记录)
+[独立价格表](model-prices.md) · [查看分档价格](#分档价格) · [查询脚本](scripts/list-models.mjs) · [中文字幕](subtitles/api/clawd-full.srt) · [MiniMax 视频与下载](#视频体验记录)
 
 <details>
 <summary>查看 CC Switch 获取模型列表的截图（共 20 个）</summary>
@@ -544,7 +544,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 同一个 Clawd，九种演法。P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费。P2 按下方编号完整连播九条短片。
 
-**九条短片共用的原版文案** · [下载原版字幕](subtitles/clawd-full.srt)
+**九条短片共用的原版文案** · [下载原版字幕](subtitles/api/clawd-full.srt)
 
 > 你说得对，但是「Claude账号被Anthropic封禁」是由Anthropic自主研发的一款全新账号风控体验。
 >
@@ -572,7 +572,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
 
-MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 第 3 条用 Release 中的 `opening.mp4` 续拍，第 4、5 条直接使用 `images/claude.clawd.png` 作为角色参考图。H3 Fast 的云希配音脚本按原始参数补写，合成沿用[原版字幕](subtitles/clawd-full.srt)。
+MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 第 3 条用 Release 中的 `opening.mp4` 续拍，第 4、5 条直接使用 `images/claude.clawd.png` 作为角色参考图。H3 Fast 的云希配音脚本按原始参数补写，合成沿用[原版字幕](subtitles/api/clawd-full.srt)。
 
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
@@ -599,7 +599,7 @@ MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWa
 ![uv 0.9.28](https://img.shields.io/badge/uv-0.9.28-6534B8?logo=uv&logoColor=white)
 ![edge-tts 7.4.2](https://img.shields.io/badge/edge--tts-7.4.2-3776AB?logo=python&logoColor=white)
 
-用 uv 运行 Python 的 `edge-tts`，选择云希（`zh-CN-YunxiNeural`）合成旁白，按词级时间戳整理 [SRT 字幕](subtitles/clawd-full.srt)。Node.js 脚本通过内置模块 `node:child_process` 的 `execFileSync` 调用 FFmpeg，完成变速、字幕烧录、混音与 H.264/AAC 编码。合成脚本无需第三方 npm 包。
+用 uv 运行 Python 的 `edge-tts`，选择云希（`zh-CN-YunxiNeural`）合成旁白，按词级时间戳整理 [SRT 字幕](subtitles/api/clawd-full.srt)。Node.js 脚本通过内置模块 `node:child_process` 的 `execFileSync` 调用 FFmpeg，完成变速、字幕烧录、混音与 H.264/AAC 编码。合成脚本无需第三方 npm 包。
 
 ### 2. MiniMax H3 Fast · 冲线夺冠，账号禁赛
 
