@@ -538,11 +538,19 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ## 视频体验记录
 
+每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
+
+MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 续拍使用该版本 Release 中的 `opening.mp4`。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
+
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221"><img src="images/screenshot/minimax-h3-fast-20261221-164114/clawd-voiced.png" width="280" alt="MiniMax H3 Fast 配音版第 5.55 秒，Clawd 打开金色宝箱"></a>
 
 [查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221)
+
+脚本目录 [`scripts/minimax-h3-fast-20261221-164114/`](scripts/minimax-h3-fast-20261221-164114/)
+
+[视频生成](scripts/minimax-h3-fast-20261221-164114/video.mjs) · [配音与字幕](scripts/minimax-h3-fast-20261221-164114/voice.py) · [本地合成](scripts/minimax-h3-fast-20261221-164114/compose.mjs)
 
 | 版本 | 时长 | 画面与声音 | 下载 |
 | --- | ---: | --- | --- |
@@ -565,7 +573,11 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221"><img src="images/screenshot/happywan-20261221-180049/clawd-voiced.png" width="280" alt="HappyWan · 退回原寄处，Clawd 变成邮票"></a>
 
-[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221) · [生成与合成脚本](scripts/happywan-20261221-180049/)
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221)
+
+脚本目录 [`scripts/happywan-20261221-180049/`](scripts/happywan-20261221-180049/)
+
+[视频生成](scripts/happywan-20261221-180049/video.mjs) · [配音与字幕](scripts/happywan-20261221-180049/voice.py) · [本地合成](scripts/happywan-20261221-180049/compose.mjs)
 
 | 版本 | 时长 | 画面与声音 | 下载 |
 | --- | ---: | --- | --- |
@@ -581,6 +593,10 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 [查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221)
 
+脚本目录 [`scripts/wan3.0-video-20261221-173604/`](scripts/wan3.0-video-20261221-173604/)
+
+[视频生成](scripts/wan3.0-video-20261221-173604/video.mjs) · [配音与字幕](scripts/wan3.0-video-20261221-173604/voice.py) · [本地合成](scripts/wan3.0-video-20261221-173604/compose.mjs)
+
 | 版本 | 时长 | 画面与声音 | 下载 |
 | --- | ---: | --- | --- |
 | 中文配音字幕版 | 36.50 秒 | 晓晓女声、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221/clawd-voiced.mp4) |
@@ -592,7 +608,11 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine"><img src="images/screenshot/minimax-h3-20261221-180335/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · 抓娃娃机里的 Claude，机械爪抓住 Clawd 玩偶"></a>
 
-[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine) · [生成与合成脚本](scripts/minimax-h3-20261221-180335/)
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine)
+
+脚本目录 [`scripts/minimax-h3-20261221-180335/`](scripts/minimax-h3-20261221-180335/)
+
+[视频生成](scripts/minimax-h3-20261221-180335/video.mjs) · [配音与字幕](scripts/minimax-h3-20261221-180335/voice.py) · [本地合成](scripts/minimax-h3-20261221-180335/compose.mjs)
 
 | 版本 | 时长 | 画面与声音 | 下载 |
 | --- | ---: | --- | --- |
