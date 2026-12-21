@@ -1,0 +1,12 @@
+* text=auto
+*.mjs text eol=lf
+*.md text eol=lf
+*.srt text eol=lf linguist-language=SubRip-Text linguist-detectable=true
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.mp4 binary
+*.mov binary
+*.mkv binary
+*.png binary
+*.jpg binary
+*.wav binary
