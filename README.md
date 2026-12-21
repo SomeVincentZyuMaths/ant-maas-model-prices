@@ -528,13 +528,17 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ## 支付宝邀请奖励与 Token Plan
 
-2026 年 12 月 21 日，蚂蚁数科 MaaS 活动页显示，受邀新用户注册并绑定邀请关系后，双方各得 **2,000 Credits**，每日邀请新用户上限为 10 人。以下两张网页截图已裁去个人信息。
+2026 年 12 月 21 日，蚂蚁数科 MaaS 活动页显示，受邀新用户注册并绑定邀请关系后，双方各得 **2,000 Credits**，每日邀请新用户上限为 10 人。以下网页截图已裁去账号信息。
 
 ![支付宝邀请活动奖励及规则](images/screenshot/alipay-invite-rewards.png)
 
 在「我的订阅」中可以看到已生效的邀请奖励。页面提示使用 Token Plan for Agent 专用 API Key 才能抵扣套餐额度，未使用的余额到期作废。
 
 ![Token Plan 订阅页的专用密钥提示与邀请奖励状态](images/screenshot/alipay-token-plan.png)
+
+点左侧「我的订阅」可以查看总余额和每笔奖励的到期日。12 月 21 日截图时，我收到 5 笔邀请奖励，共 10,000 Credits，已使用 6,273.54，剩余 **3,726.46 Credits**。下方每张套餐卡片左侧的数字是已用额度，右侧百分比才是剩余比例。
+
+![我的订阅中 5 笔邀请奖励的使用明细、剩余额度及左下角邀请入口](images/screenshot/alipay-invite-credit-balance-20261221.png)
 
 ## 视频体验记录
 
@@ -569,7 +573,24 @@ MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWa
 
 用 uv 运行 Python 的 `edge-tts`，选择云希（`zh-CN-YunxiNeural`）合成旁白，按词级时间戳整理 [SRT 字幕](clawd-full.srt)。Node.js 脚本通过内置模块 `node:child_process` 的 `execFileSync` 调用 FFmpeg，完成变速、字幕烧录、混音与 H.264/AAC 编码。合成脚本无需第三方 npm 包。
 
-### 2. HappyWan · 退回原寄处
+### 2. MiniMax H3 Fast · 冲线夺冠，账号禁赛
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221-kart"><img src="images/screenshot/minimax-h3-fast-20261221-193853/clawd-voiced.png" width="280" alt="Clawd 驾驶卡丁车冲过终点"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221-kart)
+
+脚本目录 [`scripts/minimax-h3-fast-20261221-193853/`](scripts/minimax-h3-fast-20261221-193853/)
+
+[视频生成](scripts/minimax-h3-fast-20261221-193853/video.mjs) · [配音与字幕](scripts/minimax-h3-fast-20261221-193853/voice.py) · [本地合成](scripts/minimax-h3-fast-20261221-193853/compose.mjs)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 34.00 秒 | 陕西晓妮、18 段中文字幕，480 × 864 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-fast-20261221-kart/clawd-voiced.mp4) |
+| 模型直出原片 | 15.08 秒 | 霓虹赛道，含模型原声 | [下载 clawd.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-fast-20261221-kart/clawd.mp4) |
+
+Clawd 刚冲过终点，奖杯还没摸到，禁止通行牌就落了下来。和第 1 条一样，这次给模型写了分镜。配音版在约 17.37 秒开始倒放画面和赛道音效，旁白和字幕继续向前。
+
+### 3. HappyWan · 退回原寄处
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221"><img src="images/screenshot/happywan-20261221-180049/clawd-voiced.png" width="280" alt="HappyWan · 退回原寄处，Clawd 变成邮票"></a>
 
@@ -587,7 +608,7 @@ MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWa
 
 Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮箱里冒了出来。用原片最后一帧引导续拍，保留了开头，没有循环镜头。
 
-### 3. MiniMax H3 标准版 · Claude 账号的最后一天
+### 4. MiniMax H3 标准版 · Claude 账号的最后一天
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221"><img src="images/screenshot/minimax-h3-20261221-173604/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · Claude 账号的最后一天，配音版最后一帧"></a>
 
@@ -605,7 +626,7 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 两段 768 × 1344 的 AI 原片各约 15 秒，在机械眼锁定 Clawd 后切到追逐镜头，最后一朵白花从墓碑后探出来。
 
-### 4. MiniMax H3 标准版 · 抓娃娃机里的 Claude
+### 5. MiniMax H3 标准版 · 抓娃娃机里的 Claude
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine"><img src="images/screenshot/minimax-h3-20261221-180335/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · 抓娃娃机里的 Claude，机械爪抓住 Clawd 玩偶"></a>
 
@@ -623,7 +644,7 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 
 这次把 Clawd 做成了毛绒玩偶。机械爪刚把它从玩偶堆里捞起来，红色挂锁就亮了。它沿着螺旋滑道掉进退币口，变成一枚印着自己的金币。
 
-### 5. 万相 3.0 · 封禁与重生
+### 6. 万相 3.0 · 封禁与重生
 
 <a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221-rebirth"><img src="images/screenshot/wan3.0-video-20261221-185001/clawd-voiced.png" width="280" alt="霓虹键盘上，Clawd 正在分解成发光的橘色像素"></a>
 
@@ -639,6 +660,23 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 | 模型直出原片 | 15.02 秒 | 像素街机风格，含模型原声 | [下载 original.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221-rebirth/original.mp4) |
 
 红光扫过键盘，Clawd 散成橘色像素，拼成一把红锁。旁白念完「导引审查之力」后，画面开始倒放，红锁又变回 Clawd。整片只生成了一次视频，配音和字幕沿用上一版万相的晓晓录音与时间轴，从头到尾正常播放。
+
+### 7. Qwen-Image 2.0 · Clawd 的纸海历险记
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/qwen-image-2.0-20261221-paper-sea"><img src="images/screenshot/qwen-image-2.0-20261221-193052/clawd-voiced.png" width="280" alt="Clawd 乘纸船在月下破浪"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/qwen-image-2.0-20261221-paper-sea)
+
+脚本目录 [`scripts/qwen-image-2.0-20261221-193052/`](scripts/qwen-image-2.0-20261221-193052/)
+
+[分镜生图](scripts/qwen-image-2.0-20261221-193052/images.mjs) · [配音与字幕](scripts/qwen-image-2.0-20261221-193052/voice.py) · [本地合成](scripts/qwen-image-2.0-20261221-193052/compose.mjs)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 41.50 秒 | 东北晓北、18 段中文字幕，864 × 1536 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/qwen-image-2.0-20261221-paper-sea/clawd-voiced.mp4) |
+| 分镜原图 | — | 8 张剪纸风格的 PNG 图片 | [下载 storyboard.zip](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/qwen-image-2.0-20261221-paper-sea/storyboard.zip) |
+
+Clawd 驾着纸船出海，刚领到的奖章变成了铁锚。小鱼们把它救出海底，它又一头扎进漂流瓶。Qwen-Image 2.0 只负责画出 8 张分镜，推拉运镜和转场由 FFmpeg 按旁白节奏完成。复现时把原图解压到对应输出目录。直接给生图脚本传入分镜序号会调用计费接口。
 
 ## 本地复查
 

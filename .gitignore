@@ -9,6 +9,7 @@ video-status.json
 /images/*
 !/images/screenshot/
 /images/screenshot/*
+!/images/screenshot/alipay-invite-credit-balance-20261221.png
 !/images/screenshot/cc-switch-model-list.png
 !/images/screenshot/alipay-token-plan.png
 !/images/screenshot/alipay-invite-rewards.png
@@ -42,3 +43,11 @@ node_modules/
 *.log
 Thumbs.db
 .DS_Store
+
+!/images/screenshot/minimax-h3-fast-20261221-193853/
+/images/screenshot/minimax-h3-fast-20261221-193853/*
+!/images/screenshot/minimax-h3-fast-20261221-193853/clawd-voiced.png
+
+!/images/screenshot/qwen-image-2.0-20261221-193052/
+/images/screenshot/qwen-image-2.0-20261221-193052/*
+!/images/screenshot/qwen-image-2.0-20261221-193052/clawd-voiced.png
