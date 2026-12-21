@@ -2,7 +2,7 @@ from pathlib import Path
 import asyncio,json,re,edge_tts
 root=Path(__file__).resolve().parents[2]
 out=root/'output'/Path(__file__).parent.name
-lines=[p.splitlines()[-1] for p in (root/'clawd-full.srt').read_text(encoding='utf-8-sig').strip().split('\n\n')]
+lines=[p.splitlines()[-1] for p in (root/'subtitles/clawd-full.srt').read_text(encoding='utf-8-sig').strip().split('\n\n')]
 original='你说得对，但是「Claude账号被Anthropic封禁」是由Anthropic自主研发的一款全新账号风控体验。事件发生在一个被称作「服务条款」的合规世界中，在这里，被风控选中的人将被授予「封禁通知」，导引审查之力。用户将扮演一位名为「Claude账号」的神秘角色，在自由的使用中邂逅性格各异、能力独特的提示词们，和它们一起完成复杂任务，触碰政策边界——同时，逐步发掘「账号被Anthropic封禁」的真相。'
 assert ''.join(lines)==original
 async def main():
