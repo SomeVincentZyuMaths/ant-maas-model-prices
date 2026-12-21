@@ -9,7 +9,7 @@
 
 CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改成 `GET /v1/models?limit=100&withPrice=true` 后，拿到了 **80 个不同的模型 ID**，返回的 `has_more` 为假。能列出模型还不能证明当前套餐有调用权限。
 
-[独立价格表](model-prices.md) · [查看分档价格](#分档价格) · [查询脚本](scripts/list-models.mjs) · [中文字幕](clawd-full.srt)
+[独立价格表](model-prices.md) · [查看分档价格](#分档价格) · [查询脚本](scripts/list-models.mjs) · [中文字幕](clawd-full.srt) · [MiniMax 视频与下载](#视频体验记录)
 
 <details>
 <summary>查看 CC Switch 获取模型列表的截图（共 20 个）</summary>
@@ -538,9 +538,30 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ## 视频体验记录
 
-完整版采用本地动画与 Edge TTS 云希配音，未使用云端生成的视频。原文正常语速读完约 32.7 秒。按语音时间戳分成 18 段字幕，依次带出风控扫描、服务条款神殿、抽卡掉落、提示词组队和封禁结局。先定旁白长度，才有时间把“不要动其他代码”和“顺便重构整个项目”这两个队友一起放进画面。
+### MiniMax H3 Fast · 开局出金，号没了
 
-**HappyWan 单独测试**。先用神殿合成图，再直接用 Clawd 原始 PNG，均只提供一张图片和文字提示，没有上传本地视频。每条请求 480P、5 秒，按输出标价估算各 1.50 元。截至北京时间 16:21:50 两条均为 `PENDING`。此前空输入参数检查也被服务端排队。三次请求的实际扣费均未知。返回任务号只表示受理，还无法评价成片质量或角色还原度。
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 33.46 秒 | 完整旁白、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-fast-20261221/clawd-voiced.mp4) |
+| 模型直出原片 | 15.08 秒 | 仅用 Clawd 原图和文字提示生成，含模型原声 | [下载 clawd.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-fast-20261221/clawd.mp4) |
+
+两版均为 480 × 864 竖屏。原片里，Clawd 打开宝箱，抽出一枚把自己拍扁的公章。为了让公章落下的瞬间对上「封禁通知」，配音版稍微放慢了前半段。约 17.4 秒后，镜头放大并水平翻转，重放这段冒险，让 32.7 秒的旁白自然读完。
+
+#### 本地合成工具
+
+![Node.js 24.23.0](https://img.shields.io/badge/Node.js-24.23.0-339933?logo=nodedotjs&logoColor=white)
+![node:child_process execFileSync](https://img.shields.io/badge/node%3Achild__process-execFileSync-41454A?logo=javascript&logoColor=white)
+![FFmpeg N-120214](https://img.shields.io/badge/FFmpeg-N--120214-007808?logo=ffmpeg&logoColor=white)
+![uv 0.9.28](https://img.shields.io/badge/uv-0.9.28-6534B8?logo=uv&logoColor=white)
+![edge-tts 7.4.2](https://img.shields.io/badge/edge--tts-7.4.2-3776AB?logo=python&logoColor=white)
+
+用 uv 运行 Python 的 `edge-tts`，选择云希（`zh-CN-YunxiNeural`）合成旁白，按词级时间戳整理 [SRT 字幕](clawd-full.srt)。Node.js 脚本通过内置模块 `node:child_process` 的 `execFileSync` 调用 FFmpeg，完成变速、字幕烧录、混音与 H.264/AAC 编码。合成脚本无需第三方 npm 包。
+
+### HappyWan · 两次首帧测试
+
+分别用神殿合成图和 Clawd 原始 PNG 作为首帧，两条任务都成功生成了 5 秒、480P 的竖屏视频。按接口输出标价估算每条 1.50 元，实际扣费以账单为准。
 
 ## 本地复查
 
