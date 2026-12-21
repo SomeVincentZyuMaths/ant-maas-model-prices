@@ -561,9 +561,19 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 用 uv 运行 Python 的 `edge-tts`，选择云希（`zh-CN-YunxiNeural`）合成旁白，按词级时间戳整理 [SRT 字幕](clawd-full.srt)。Node.js 脚本通过内置模块 `node:child_process` 的 `execFileSync` 调用 FFmpeg，完成变速、字幕烧录、混音与 H.264/AAC 编码。合成脚本无需第三方 npm 包。
 
-### 2. HappyWan · 两次首帧测试
+### 2. HappyWan · 退回原寄处
 
-分别用神殿合成图和 Clawd 原始 PNG 作为首帧，两条任务都成功生成了 5 秒、480P 的竖屏视频。按接口输出标价估算每条 1.50 元，实际扣费以账单为准。
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221"><img src="images/screenshot/happywan-20261221-180049/clawd-voiced.png" width="280" alt="HappyWan · 退回原寄处，Clawd 变成邮票"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/happywan-20261221) · [生成与合成脚本](scripts/happywan-20261221-180049/)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 32.30 秒 | 晓伊女声、18 段中文字幕，480 × 854 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221/clawd-voiced.mp4) |
+| 原片开头 | 5.04 秒 | 神殿里的公章把 Clawd 拍成薄片 | [下载 opening.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221/opening.mp4) |
+| 模型续拍 | 25.04 秒 | 从邮票到纸飞机，最后回到邮局 | [下载 continuation.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/happywan-20261221/continuation.mp4) |
+
+Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮箱里冒了出来。用原片最后一帧引导续拍，保留了开头，没有循环镜头。
 
 ### 3. 万相 3.0 · Claude 账号的最后一天
 
@@ -578,19 +588,19 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 模型一次生成约 30 秒的 480 × 854 竖屏动画，从夜里敲代码一直演到墓碑旁开出小白花。
 
-### 4. MiniMax H3 标准版 · Claude 账号的最后一天
+### 4. MiniMax H3 标准版 · 抓娃娃机里的 Claude
 
-<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221"><img src="images/screenshot/minimax-h3-20261221-173604/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · Claude 账号的最后一天，配音版最后一帧"></a>
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine"><img src="images/screenshot/minimax-h3-20261221-180335/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · 抓娃娃机里的 Claude，机械爪抓住 Clawd 玩偶"></a>
 
-[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221)
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221-claw-machine) · [生成与合成脚本](scripts/minimax-h3-20261221-180335/)
 
 | 版本 | 时长 | 画面与声音 | 下载 |
 | --- | ---: | --- | --- |
-| 中文配音字幕版 | 33.75 秒 | 云健男声、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/clawd-voiced.mp4) |
-| 模型直出第 1 段 | 15.08 秒 | 键盘冒火花，机械眼锁定主角 | [下载 part1.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/part1.mp4) |
-| 模型直出第 2 段 | 15.08 秒 | 警告弹窗追逐，激光落下 | [下载 part2.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/part2.mp4) |
+| 中文配音字幕版 | 33.50 秒 | 云扬男声、18 段中文字幕，768 × 1344 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221-claw-machine/clawd-voiced.mp4) |
+| 模型直出第 1 段 | 15.08 秒 | 机械爪夹起玩偶，红色挂锁亮起 | [下载 part1.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221-claw-machine/part1.mp4) |
+| 模型直出第 2 段 | 15.08 秒 | 穿过螺旋滑道，从退币口变成金币 | [下载 part2.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221-claw-machine/part2.mp4) |
 
-两段 768 × 1344 的 AI 原片各约 15 秒，在机械眼锁定 Clawd 后切到追逐镜头，最后一朵白花从墓碑后探出来。
+这次把 Clawd 做成了毛绒玩偶。机械爪刚把它从玩偶堆里捞起来，红色挂锁就亮了。它沿着螺旋滑道掉进退币口，变成一枚印着自己的金币。
 
 ## 本地复查
 
