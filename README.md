@@ -538,7 +538,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ## 视频体验记录
 
-### MiniMax H3 Fast · 开局出金，号没了
+### 1. MiniMax H3 Fast · 开局出金，号没了
 
 [查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-fast-20261221)
 
@@ -559,7 +559,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 用 uv 运行 Python 的 `edge-tts`，选择云希（`zh-CN-YunxiNeural`）合成旁白，按词级时间戳整理 [SRT 字幕](clawd-full.srt)。Node.js 脚本通过内置模块 `node:child_process` 的 `execFileSync` 调用 FFmpeg，完成变速、字幕烧录、混音与 H.264/AAC 编码。合成脚本无需第三方 npm 包。
 
-### HappyWan · 两次首帧测试
+### 2. HappyWan · 两次首帧测试
 
 分别用神殿合成图和 Clawd 原始 PNG 作为首帧，两条任务都成功生成了 5 秒、480P 的竖屏视频。按接口输出标价估算每条 1.50 元，实际扣费以账单为准。
 
