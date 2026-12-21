@@ -569,16 +569,30 @@ P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费�
 | P1 精简讲解 | 03:17 | [P1-精简讲解.srt](subtitles/bilibili/P1-精简讲解.srt) |
 | P2 九条纯享 | 05:11 | [P2-九条纯享.srt](subtitles/bilibili/P2-九条纯享.srt) |
 
-<details>
-<summary>展开 6 张 B 站封面 · 1920 × 1080，点击图片查看原图</summary>
+[![B 站正式封面 · Clawd 渲染大赛](images/covers/bilibili/05-marathon.jpg)](images/covers/bilibili/05-marathon.jpg)
 
-| 01 月下纸船 | 02 渲染大赛 |
-| --- | --- |
-| [![免费鸡蛋拍了九条片](images/covers/bilibili/01-moon.jpg)](images/covers/bilibili/01-moon.jpg) | [![一张图，九种演法](images/covers/bilibili/02-contest.jpg)](images/covers/bilibili/02-contest.jpg) |
-| **03 封号梗** | **04 积分花费** |
-| [![你说得对，但是号没了](images/covers/bilibili/03-ban.jpg)](images/covers/bilibili/03-ban.jpg) | [![8000 积分都花哪了](images/covers/bilibili/04-credits.jpg)](images/covers/bilibili/04-credits.jpg) |
-| **05 九条纯享** | **06 制作教程** |
-| [![九条纯享](images/covers/bilibili/05-marathon.jpg)](images/covers/bilibili/05-marathon.jpg) | [![免费鸡蛋能做 AI 视频？](images/covers/bilibili/06-tutorial.jpg)](images/covers/bilibili/06-tutorial.jpg) |
+<details>
+<summary>展开另外 5 张备选封面 · 点击图片查看原图</summary>
+
+**01 · 月下纸船**
+
+[![月下纸船](images/covers/bilibili/01-moon.jpg)](images/covers/bilibili/01-moon.jpg)
+
+**02 · 一张图，九种演法**
+
+[![一张图，九种演法](images/covers/bilibili/02-contest.jpg)](images/covers/bilibili/02-contest.jpg)
+
+**03 · 封号梗**
+
+[![封号梗](images/covers/bilibili/03-ban.jpg)](images/covers/bilibili/03-ban.jpg)
+
+**04 · 积分花费**
+
+[![积分花费](images/covers/bilibili/04-credits.jpg)](images/covers/bilibili/04-credits.jpg)
+
+**06 · 制作教程**
+
+[![制作教程](images/covers/bilibili/06-tutorial.jpg)](images/covers/bilibili/06-tutorial.jpg)
 
 </details>
 
