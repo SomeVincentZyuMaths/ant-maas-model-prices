@@ -542,6 +542,26 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ## 视频体验记录
 
+同一个 Clawd，九种演法。P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费。P2 按下方编号完整连播九条短片。
+
+| 分 P | 时长 | 字幕 |
+| --- | ---: | --- |
+| P1 精简讲解 | 03:17 | [P1-精简讲解.srt](subtitles/bilibili/P1-精简讲解.srt) |
+| P2 九条纯享 | 05:11 | [P2-九条纯享.srt](subtitles/bilibili/P2-九条纯享.srt) |
+
+<details>
+<summary>展开 6 张 B 站封面 · 1920 × 1080，点击图片查看原图</summary>
+
+| 01 月下纸船 | 02 渲染大赛 |
+| --- | --- |
+| [![免费鸡蛋拍了九条片](covers/bilibili/01-moon.jpg)](covers/bilibili/01-moon.jpg) | [![一张图，九种演法](covers/bilibili/02-contest.jpg)](covers/bilibili/02-contest.jpg) |
+| **03 封号梗** | **04 积分花费** |
+| [![你说得对，但是号没了](covers/bilibili/03-ban.jpg)](covers/bilibili/03-ban.jpg) | [![8000 积分都花哪了](covers/bilibili/04-credits.jpg)](covers/bilibili/04-credits.jpg) |
+| **05 九条纯享** | **06 制作教程** |
+| [![九条纯享](covers/bilibili/05-marathon.jpg)](covers/bilibili/05-marathon.jpg) | [![免费鸡蛋能做 AI 视频？](covers/bilibili/06-tutorial.jpg)](covers/bilibili/06-tutorial.jpg) |
+
+</details>
+
 每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
 
 MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 第 3 条用 Release 中的 `opening.mp4` 续拍，第 4、5 条直接使用 `images/claude.clawd.png` 作为角色参考图。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
