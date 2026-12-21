@@ -8,8 +8,9 @@ import { readFileSync } from 'node:fs'
 const tasks = JSON.parse(readFileSync(new URL('../private/tasks.json', import.meta.url)))
 const check = fileURLToPath(new URL('check-video.mjs', import.meta.url))
 const status = new URL('../private/video-status.json', import.meta.url)
-const deadline = Date.now() + 3600000
-while (Date.now() < deadline) {
+const interval = 10 * 60 * 1000
+while (true) {
+  const nextCheck = Date.now() + interval
   for (const task of tasks) {
     if (task.done) continue
     try {
@@ -26,5 +27,5 @@ while (Date.now() < deadline) {
     writeFileSync(status, JSON.stringify(tasks, null, 2))
   }
   if (tasks.every(task => task.done)) break
-  await sleep(60000)
+  await sleep(Math.max(1000, nextCheck - Date.now()))
 }
