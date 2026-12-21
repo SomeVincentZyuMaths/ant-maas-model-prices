@@ -542,7 +542,11 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ## 视频体验记录
 
-同一个 Clawd，九种演法。P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费。P2 按下方编号完整连播九条短片。
+<p align="center">
+  <a href="images/claude.clawd.png"><img src="images/claude.clawd.png" width="220" alt="Clawd 原始参考图，一只橘红色的像素小螃蟹"></a>
+</p>
+
+**同一个 Clawd，九种演法。** P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费。P2 按下方编号完整连播九条短片。
 
 **九条短片共用的原版文案** · [下载原版字幕](subtitles/api/clawd-full.srt)
 
@@ -572,7 +576,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
 
-MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 第 3 条用 Release 中的 `opening.mp4` 续拍，第 4、5 条直接使用 `images/claude.clawd.png` 作为角色参考图。H3 Fast 的云希配音脚本按原始参数补写，合成沿用[原版字幕](subtitles/api/clawd-full.srt)。
+MiniMax 和万相使用仓库里的 [Clawd 原图](images/claude.clawd.png) 作为参考。HappyWan 第 3 条用 Release 中的 `opening.mp4` 续拍，第 4、5 条直接使用 `images/claude.clawd.png` 作为角色参考图。H3 Fast 的云希配音脚本按原始参数补写，合成沿用[原版字幕](subtitles/api/clawd-full.srt)。
 
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
