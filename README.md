@@ -540,7 +540,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
 
-MiniMax 生成视频时需要自备 `images/claude.clawd.png`。HappyWan 续拍使用该版本 Release 中的 `opening.mp4`。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
+MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 续拍使用该版本 Release 中的 `opening.mp4`。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
 
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
@@ -622,6 +622,23 @@ Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮�
 | 模型直出第 2 段 | 15.08 秒 | 穿过螺旋滑道，从退币口变成金币 | [下载 part2.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221-claw-machine/part2.mp4) |
 
 这次把 Clawd 做成了毛绒玩偶。机械爪刚把它从玩偶堆里捞起来，红色挂锁就亮了。它沿着螺旋滑道掉进退币口，变成一枚印着自己的金币。
+
+### 5. 万相 3.0 · 封禁与重生
+
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221-rebirth"><img src="images/screenshot/wan3.0-video-20261221-185001/clawd-voiced.png" width="280" alt="霓虹键盘上，Clawd 正在分解成发光的橘色像素"></a>
+
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221-rebirth)
+
+脚本目录 [`scripts/wan3.0-video-20261221-185001/`](scripts/wan3.0-video-20261221-185001/)
+
+[视频生成](scripts/wan3.0-video-20261221-185001/video.mjs) · [配音与字幕](scripts/wan3.0-video-20261221-185001/voice.py) · [本地合成](scripts/wan3.0-video-20261221-185001/compose.mjs)
+
+| 版本 | 时长 | 画面与声音 | 下载 |
+| --- | ---: | --- | --- |
+| 中文配音字幕版 | 36.50 秒 | 晓晓女声、18 段中文字幕，480 × 854 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221-rebirth/clawd-voiced.mp4) |
+| 模型直出原片 | 15.02 秒 | 像素街机风格，含模型原声 | [下载 original.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221-rebirth/original.mp4) |
+
+红光扫过键盘，Clawd 散成橘色像素，拼成一把红锁。旁白念完「导引审查之力」后，画面开始倒放，红锁又变回 Clawd。整片只生成了一次视频，配音和字幕沿用上一版万相的晓晓录音与时间轴，从头到尾正常播放。
 
 ## 本地复查
 
