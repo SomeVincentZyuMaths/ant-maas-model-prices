@@ -540,7 +540,7 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 每个版本下方都列出了对应的仓库相对路径。视频生成脚本使用 `--submit` 时会请求计费接口。只想本地合成时，可把对应 Release 的原片放进与脚本目录同名的 `output/` 子目录，再运行配音和合成脚本。
 
-MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWan 续拍使用该版本 Release 中的 `opening.mp4`。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
+MiniMax 生成视频时需要自备 `images/claude.clawd.png`。HappyWan 续拍使用该版本 Release 中的 `opening.mp4`。H3 Fast 的云希配音脚本按原始参数补写，合成沿用仓库根目录的字幕。
 
 ### 1. MiniMax H3 Fast · 开局出金，号没了
 
@@ -587,22 +587,23 @@ MiniMax 和万相生成视频时需要自备 `images/claude.clawd.png`。HappyWa
 
 Clawd 被拍成一张邮票，搭上纸飞机逃出邮局，最后又从红邮箱里冒了出来。用原片最后一帧引导续拍，保留了开头，没有循环镜头。
 
-### 3. 万相 3.0 · Claude 账号的最后一天
+### 3. MiniMax H3 标准版 · Claude 账号的最后一天
 
-<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221"><img src="images/screenshot/wan3.0-video-20261221-173604/clawd-voiced.png" width="280" alt="万相 3.0 · Claude 账号的最后一天，配音版最后一帧"></a>
+<a href="https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221"><img src="images/screenshot/minimax-h3-20261221-173604/clawd-voiced.png" width="280" alt="MiniMax H3 标准版 · Claude 账号的最后一天，配音版最后一帧"></a>
 
-[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/wan3.0-video-20261221)
+[查看 GitHub Release 与全部附件](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/tag/minimax-h3-20261221)
 
-脚本目录 [`scripts/wan3.0-video-20261221-173604/`](scripts/wan3.0-video-20261221-173604/)
+脚本目录 [`scripts/minimax-h3-20261221-173604/`](scripts/minimax-h3-20261221-173604/)
 
-[视频生成](scripts/wan3.0-video-20261221-173604/video.mjs) · [配音与字幕](scripts/wan3.0-video-20261221-173604/voice.py) · [本地合成](scripts/wan3.0-video-20261221-173604/compose.mjs)
+[视频生成](scripts/minimax-h3-20261221-173604/video.mjs) · [配音与字幕](scripts/minimax-h3-20261221-173604/voice.py) · [本地合成](scripts/minimax-h3-20261221-173604/compose.mjs)
 
 | 版本 | 时长 | 画面与声音 | 下载 |
 | --- | ---: | --- | --- |
-| 中文配音字幕版 | 36.50 秒 | 晓晓女声、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221/clawd-voiced.mp4) |
-| 模型直出原片 | 30.02 秒 | 从敲代码到触碰政策边界，含模型原声 | [下载 part1.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/wan3.0-video-20261221/part1.mp4) |
+| 中文配音字幕版 | 33.75 秒 | 云健男声、18 段中文字幕，保留并压低原声 | [下载 clawd-voiced.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/clawd-voiced.mp4) |
+| 模型直出第 1 段 | 15.08 秒 | 键盘冒火花，机械眼锁定主角 | [下载 part1.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/part1.mp4) |
+| 模型直出第 2 段 | 15.08 秒 | 警告弹窗追逐，激光落下 | [下载 part2.mp4](https://github.com/SomeVincentZyuMaths/ant-maas-model-prices/releases/download/minimax-h3-20261221/part2.mp4) |
 
-模型一次生成约 30 秒的 480 × 854 竖屏动画，从夜里敲代码一直演到墓碑旁开出小白花。
+两段 768 × 1344 的 AI 原片各约 15 秒，在机械眼锁定 Clawd 后切到追逐镜头，最后一朵白花从墓碑后探出来。
 
 ### 4. MiniMax H3 标准版 · 抓娃娃机里的 Claude
 
