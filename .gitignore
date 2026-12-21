@@ -8,6 +8,7 @@ video-status.json
 *.key
 /images/*
 !/images/claude.clawd.png
+!/images/covers/
 !/images/screenshot/
 /images/screenshot/*
 !/images/screenshot/alipay-invite-credit-balance-20261221.png

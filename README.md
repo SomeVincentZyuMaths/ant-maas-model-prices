@@ -9,7 +9,7 @@
 
 CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改成 `GET /v1/models?limit=100&withPrice=true` 后，拿到了 **80 个不同的模型 ID**，返回的 `has_more` 为假。能列出模型还不能证明当前套餐有调用权限。
 
-[独立价格表](model-prices.md) · [查看分档价格](#分档价格) · [查询脚本](scripts/list-models.mjs) · [中文字幕](subtitles/api/clawd-full.srt) · [MiniMax 视频与下载](#视频体验记录)
+[独立价格表](model-prices.md) · [查看分档价格](#分档价格) · [查询脚本](scripts/list-models.mjs) · [中文字幕](subtitles/api/clawd-full.srt) · [AI 视频渲染大赛与下载](#clawd-的-ai-视频渲染大赛)
 
 <details>
 <summary>查看 CC Switch 获取模型列表的截图（共 20 个）</summary>
@@ -540,13 +540,21 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 ![我的订阅中 5 笔邀请奖励的使用明细、剩余额度及左下角邀请入口](images/screenshot/alipay-invite-credit-balance-20261221.png)
 
-## 视频体验记录
+<a id="视频体验记录"></a>
+
+## Clawd 的 AI 视频渲染大赛
 
 <p align="center">
   <a href="images/claude.clawd.png"><img src="images/claude.clawd.png" width="220" alt="Clawd 原始参考图，一只橘红色的像素小螃蟹"></a>
 </p>
 
-**同一个 Clawd，九种演法。** P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费。P2 按下方编号完整连播九条短片。
+**同一个 Clawd，九种演法。** 把上面这只小螃蟹交给不同的 AI 模型，看看它们会怎么拍「Claude 账号被 Anthropic 封禁」。有的让它开赛车，有的把它塞进抓娃娃机，还有的让它坐着纸船出海。
+
+大多数短片直接把这张图作为参考图传给视频 API。第 3 条接着已有片段往下拍，第 9 条则用这张图让千问画出八张分镜，再加上运镜和转场。
+
+画风和场景随便换，**台词一个字都不改**。九种 Edge TTS 音色念的都是同一篇封号文案，改编自《原神》「你说得对，但是……」这个梗。
+
+P1 让九个声音接力念完一遍台词，再讲制作流程和积分花费。P2 按下方编号完整连播九条短片。
 
 **九条短片共用的原版文案** · [下载原版字幕](subtitles/api/clawd-full.srt)
 
@@ -566,11 +574,11 @@ CC Switch 里显示 20 个模型，恰好是接口默认第一页。把请求改
 
 | 01 月下纸船 | 02 渲染大赛 |
 | --- | --- |
-| [![免费鸡蛋拍了九条片](covers/bilibili/01-moon.jpg)](covers/bilibili/01-moon.jpg) | [![一张图，九种演法](covers/bilibili/02-contest.jpg)](covers/bilibili/02-contest.jpg) |
+| [![免费鸡蛋拍了九条片](images/covers/bilibili/01-moon.jpg)](images/covers/bilibili/01-moon.jpg) | [![一张图，九种演法](images/covers/bilibili/02-contest.jpg)](images/covers/bilibili/02-contest.jpg) |
 | **03 封号梗** | **04 积分花费** |
-| [![你说得对，但是号没了](covers/bilibili/03-ban.jpg)](covers/bilibili/03-ban.jpg) | [![8000 积分都花哪了](covers/bilibili/04-credits.jpg)](covers/bilibili/04-credits.jpg) |
+| [![你说得对，但是号没了](images/covers/bilibili/03-ban.jpg)](images/covers/bilibili/03-ban.jpg) | [![8000 积分都花哪了](images/covers/bilibili/04-credits.jpg)](images/covers/bilibili/04-credits.jpg) |
 | **05 九条纯享** | **06 制作教程** |
-| [![九条纯享](covers/bilibili/05-marathon.jpg)](covers/bilibili/05-marathon.jpg) | [![免费鸡蛋能做 AI 视频？](covers/bilibili/06-tutorial.jpg)](covers/bilibili/06-tutorial.jpg) |
+| [![九条纯享](images/covers/bilibili/05-marathon.jpg)](images/covers/bilibili/05-marathon.jpg) | [![免费鸡蛋能做 AI 视频？](images/covers/bilibili/06-tutorial.jpg)](images/covers/bilibili/06-tutorial.jpg) |
 
 </details>
 
